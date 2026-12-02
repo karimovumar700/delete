@@ -1,0 +1,4 @@
+hello guys
+
+git config --global user.email "karimovumar700@gmail.com"
+git config --global user.na "karimovumar700"
